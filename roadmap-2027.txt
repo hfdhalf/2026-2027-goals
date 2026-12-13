@@ -1,0 +1,30 @@
+============================================================
+PETA JALAN & TARGET TEKNIS (2027)
+============================================================
+Terakhir diperbarui: Desember 2026
+
+[1] AKADEMIK & TUGAS AKHIR
+- Menyelesaikan perkuliahan Semester 5 & 6 dengan IPK stabil.
+- Menentukan topik dan mulai menyusun proposal Tugas Akhir (fokus: Jaringan Komputer / IoT / AI).
+- Mengajukan dan mengeksekusi proposal PKM hingga tahap pendanaan.
+
+[2] PENGEMBANGAN SKILL TEKNIS (HARD SKILLS)
+- Menguasai alur kerja Git & GitHub (branching, pull request, merge conflict).
+- Memperdalam administrasi Linux server dan jaringan.
+- Menyelesaikan proyek capstone AI & integrasi backend (FastAPI / deployment).
+- Merancang sistem embedded dan IoT yang lebih matang dari tahap prototipe.
+
+[3] KARIER & PENGALAMAN
+- Memperluas portofolio proyek di GitHub dengan dokumentasi lengkap.
+- Mempersiapkan CV dan portofolio untuk peluang magang atau posisi entry-level di bidang IoT/AI/Network Engineer.
+- Membangun relasi teknis melalui komunitas dan kolaborasi proyek kampus.
+
+[4] MANAJEMEN WAKTU & KEBIASAAN
+- Menjaga ritme pembagian waktu antara jadwal kuliah, proyek tim, dan shift kerja.
+- Mengurangi kebiasaan begadang yang tidak produktif agar fokus pagi tetap terjaga.
+- Melakukan evaluasi progres setiap akhir bulan.
+
+============================================================
+CATATAN EVALUASI SINGKAT:
+- Fokus pada penyelesaian satu modul hingga tuntas sebelum berpindah ke ide baru.
+============================================================
