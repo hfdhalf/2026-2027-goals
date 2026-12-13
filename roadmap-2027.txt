@@ -24,7 +24,25 @@ Terakhir diperbarui: Desember 2026
 - Mengurangi kebiasaan begadang yang tidak produktif agar fokus pagi tetap terjaga.
 - Melakukan evaluasi progres setiap akhir bulan.
 
+[5] DAFTAR PROYEK & PORTOFOLIO PRIORITAS
+- Finalisasi dan dokumentasi penuh proyek AI Capstone beserta layanan backend-nya.
+- Pengembangan lanjutan sistem monitoring berbasis mikrokontroler dan sensor hingga tahap pengujian stabil.
+- Eksekusi prototipe aplikasi berbasis web/PWA dan integrasi AI untuk skema PKM.
+- Publikasi minimal 3 repositori publik di GitHub dengan struktur kode dan README yang rapi.
+
+[6] TARGET KEUANGAN & KEMANDIRIAN
+- Menyisihkan sebagian penghasilan dari kerja paruh waktu untuk dana darurat dan kebutuhan komponen hardware/riset.
+- Mengelola pengeluaran harian secara lebih disiplin dengan pencatatan rutin.
+- Mengurangi pengeluaran impulsif saat mengerjakan tugas di luar.
+
+[7] TARGET EVALUASI PER KUARTAL (2027)
+- Q1 (Jan - Mar) : Finalisasi proposal PKM, penguatan fondasi Linux & Git, dan pemetaan topik Tugas Akhir.
+- Q2 (Apr - Jun) : Eksekusi proyek tim, bimbingan awal proposal Tugas Akhir, dan pembaruan CV/portofolio.
+- Q3 (Jul - Sep) : Persiapan seminar proposal Tugas Akhir dan eksplorasi peluang magang/kolaborasi teknis.
+- Q4 (Okt - Des) : Pengerjaan inti penelitian Tugas Akhir dan evaluasi menyeluruh pencapaian tahun 2027.
+
 ============================================================
 CATATAN EVALUASI SINGKAT:
 - Fokus pada penyelesaian satu modul hingga tuntas sebelum berpindah ke ide baru.
+- Konsistensi progres kecil setiap minggu lebih berharga daripada rencana besar tanpa eksekusi.
 ============================================================
